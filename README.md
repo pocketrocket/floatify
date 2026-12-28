@@ -64,8 +64,10 @@ See `test/floatify.js` for the full set of supported formats.
 ## Development
 
 ```sh
-npm test     # node --test
-npm run lint # eslint
+pnpm install          # or npm install
+pnpm test             # node --test
+pnpm run lint         # eslint
+pnpm audit --audit-level=moderate  # dependency security check (requires pnpm-lock.yaml)
 ```
 
 ## License
